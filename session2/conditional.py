@@ -7,7 +7,7 @@ elif marks<80 and marks >=50:
 else:
     print("Fail")    
 
-print("--"*9)
+print("--------"*9)
 
 age = int(input("Enter your age:"))
 criminal_record = input("Do you have any criminal records:")    
